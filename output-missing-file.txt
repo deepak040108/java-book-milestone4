@@ -1,0 +1,2 @@
+Reading missing.txt (fictional practice data)
+Sorry, the file 'missing.txt' could not be opened. Check the file name and try again.
