@@ -1,0 +1,11 @@
+# Fictional deliveries for Sample Store A. Format: id,item,quantity
+D01,Notebook,12
+D02,Pencil,40
+D03,Eraser,ten
+D04,Water bottle,7
+
+D05,Lunch box
+D06,Desk lamp,-3
+D07,USB cable,15
+D08,Phone stand,0
+D09,Pencil,25
