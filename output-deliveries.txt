@@ -1,0 +1,14 @@
+Reading deliveries.txt (fictional practice data)
+ACCEPTED line 2: D01,Notebook,12
+ACCEPTED line 3: D02,Pencil,40
+ACCEPTED line 5: D04,Water bottle,7
+ACCEPTED line 9: D07,USB cable,15
+ACCEPTED line 11: D09,Pencil,25
+
+Accepted lines: 5
+Total accepted quantity: 99
+Rejected lines: 4
+REJECTED line 4: quantity is not a whole number
+REJECTED line 7: expected exactly 3 fields: id,item,quantity
+REJECTED line 8: quantity must be greater than zero (found -3 on line 8)
+REJECTED line 10: quantity must be greater than zero (found 0 on line 10)
